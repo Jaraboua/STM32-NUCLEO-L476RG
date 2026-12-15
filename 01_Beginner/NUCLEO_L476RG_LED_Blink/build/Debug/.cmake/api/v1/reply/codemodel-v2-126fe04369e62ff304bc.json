@@ -1,0 +1,61 @@
+{
+	"configurations" : 
+	[
+		{
+			"abstractTargets" : [],
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-b5805d5c08fd3d92def4.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "NUCLEO_L476RG_LED_Blink",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "NUCLEO_L476RG_LED_Blink::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-NUCLEO_L476RG_LED_Blink-Debug-b43cc1ac06e9ca2ab268.json",
+					"name" : "NUCLEO_L476RG_LED_Blink",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/Mostafa/Desktop/STM32-NUCLEO-L476RG/01_Beginner/NUCLEO_L476RG_LED_Blink/build/Debug",
+		"source" : "C:/Users/Mostafa/Desktop/STM32-NUCLEO-L476RG/01_Beginner/NUCLEO_L476RG_LED_Blink"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 11
+	}
+}

@@ -1,0 +1,26 @@
+[
+{
+  "directory": "C:/Users/Mostafa/Desktop/STM32-NUCLEO-L476RG/01_Beginner/NUCLEO_L476RG_LED_Blink/build/Debug",
+  "command": "C:\\Users\\Mostafa\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\15.3.1+st.1\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DRTE_DEVICE_STARTUP_STM32L4XX -IC:/Users/Mostafa/Desktop/STM32-NUCLEO-L476RG/01_Beginner/NUCLEO_L476RG_LED_Blink/Inc -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mlittle-endian -mthumb -std=gnu11 -fstack-usage -Wall -Wextra -Wpedantic -Wno-unused-parameter -O0 -g3 -ggdb -o CMakeFiles\\NUCLEO_L476RG_LED_Blink.dir\\Src\\syscall.c.obj -c C:\\Users\\Mostafa\\Desktop\\STM32-NUCLEO-L476RG\\01_Beginner\\NUCLEO_L476RG_LED_Blink\\Src\\syscall.c",
+  "file": "C:/Users/Mostafa/Desktop/STM32-NUCLEO-L476RG/01_Beginner/NUCLEO_L476RG_LED_Blink/Src/syscall.c",
+  "output": "C:/Users/Mostafa/Desktop/STM32-NUCLEO-L476RG/01_Beginner/NUCLEO_L476RG_LED_Blink/build/Debug/CMakeFiles/NUCLEO_L476RG_LED_Blink.dir/Src/syscall.c.obj"
+},
+{
+  "directory": "C:/Users/Mostafa/Desktop/STM32-NUCLEO-L476RG/01_Beginner/NUCLEO_L476RG_LED_Blink/build/Debug",
+  "command": "C:\\Users\\Mostafa\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\15.3.1+st.1\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DRTE_DEVICE_STARTUP_STM32L4XX -IC:/Users/Mostafa/Desktop/STM32-NUCLEO-L476RG/01_Beginner/NUCLEO_L476RG_LED_Blink/Inc -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mlittle-endian -mthumb -std=gnu11 -fstack-usage -Wall -Wextra -Wpedantic -Wno-unused-parameter -O0 -g3 -ggdb -o CMakeFiles\\NUCLEO_L476RG_LED_Blink.dir\\Src\\sysmem.c.obj -c C:\\Users\\Mostafa\\Desktop\\STM32-NUCLEO-L476RG\\01_Beginner\\NUCLEO_L476RG_LED_Blink\\Src\\sysmem.c",
+  "file": "C:/Users/Mostafa/Desktop/STM32-NUCLEO-L476RG/01_Beginner/NUCLEO_L476RG_LED_Blink/Src/sysmem.c",
+  "output": "C:/Users/Mostafa/Desktop/STM32-NUCLEO-L476RG/01_Beginner/NUCLEO_L476RG_LED_Blink/build/Debug/CMakeFiles/NUCLEO_L476RG_LED_Blink.dir/Src/sysmem.c.obj"
+},
+{
+  "directory": "C:/Users/Mostafa/Desktop/STM32-NUCLEO-L476RG/01_Beginner/NUCLEO_L476RG_LED_Blink/build/Debug",
+  "command": "C:\\Users\\Mostafa\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\15.3.1+st.1\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DRTE_DEVICE_STARTUP_STM32L4XX -IC:/Users/Mostafa/Desktop/STM32-NUCLEO-L476RG/01_Beginner/NUCLEO_L476RG_LED_Blink/Inc -fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mlittle-endian -mthumb -std=gnu11 -fstack-usage -Wall -Wextra -Wpedantic -Wno-unused-parameter -O0 -g3 -ggdb -o CMakeFiles\\NUCLEO_L476RG_LED_Blink.dir\\Src\\main.c.obj -c C:\\Users\\Mostafa\\Desktop\\STM32-NUCLEO-L476RG\\01_Beginner\\NUCLEO_L476RG_LED_Blink\\Src\\main.c",
+  "file": "C:/Users/Mostafa/Desktop/STM32-NUCLEO-L476RG/01_Beginner/NUCLEO_L476RG_LED_Blink/Src/main.c",
+  "output": "C:/Users/Mostafa/Desktop/STM32-NUCLEO-L476RG/01_Beginner/NUCLEO_L476RG_LED_Blink/build/Debug/CMakeFiles/NUCLEO_L476RG_LED_Blink.dir/Src/main.c.obj"
+},
+{
+  "directory": "C:/Users/Mostafa/Desktop/STM32-NUCLEO-L476RG/01_Beginner/NUCLEO_L476RG_LED_Blink/build/Debug",
+  "command": "C:\\Users\\Mostafa\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\15.3.1+st.1\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DRTE_DEVICE_STARTUP_STM32L4XX -IC:/Users/Mostafa/Desktop/STM32-NUCLEO-L476RG/01_Beginner/NUCLEO_L476RG_LED_Blink/Inc -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mlittle-endian -mthumb -std=gnu11 -fstack-usage -Wall -Wextra -Wpedantic -Wno-unused-parameter -O0 -g3 -ggdb -x assembler-with-cpp -MMD -MP -o CMakeFiles\\NUCLEO_L476RG_LED_Blink.dir\\Src\\startup_stm32l476xx.S.obj -c C:\\Users\\Mostafa\\Desktop\\STM32-NUCLEO-L476RG\\01_Beginner\\NUCLEO_L476RG_LED_Blink\\Src\\startup_stm32l476xx.S",
+  "file": "C:/Users/Mostafa/Desktop/STM32-NUCLEO-L476RG/01_Beginner/NUCLEO_L476RG_LED_Blink/Src/startup_stm32l476xx.S",
+  "output": "C:/Users/Mostafa/Desktop/STM32-NUCLEO-L476RG/01_Beginner/NUCLEO_L476RG_LED_Blink/build/Debug/CMakeFiles/NUCLEO_L476RG_LED_Blink.dir/Src/startup_stm32l476xx.S.obj"
+}
+]
